@@ -61,5 +61,15 @@ california-housing-price-prediction/
 - Improve model performance through feature engineering.
 - Deploy the model.
 
+## Model Storage
+
+The trained Random Forest model is not included
+because of its large file size (approximately 138 MB).
+
+To reproduce the results:
+1. Download the dataset.
+2. Open the Jupyter Notebook.
+3. Execute all cells to preprocess the data and train the model.
+
 ## Author
 Sharvesh
