@@ -47,11 +47,12 @@ Random Forest Regressor
 
 ## Project Structure
 ```text
-california-housing-price-prediction/
+California-housing-price-prediction/
 │
 ├── housing_price_prediction.ipynb
-├── housing_model.pkl
 ├── housing_preprocessor.pkl
+├── requirements.txt
+├── .gitignore
 └── README.md
 ```
 
